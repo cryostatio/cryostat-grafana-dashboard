@@ -1,4 +1,4 @@
-FROM quay.io/centos/centos:stream9-minimal@sha256:d6cb1b8dfb2854dad8b5bd29affa165586ba957f6f245158902852b4f490744b
+FROM quay.io/centos/centos:stream9-minimal@sha256:a16137204887ea0ccf4b9717f7815f6a82aa405bf54b9fe3d963ed3c6a8e9b6b
 ARG UID=101
 ARG PORT=3000
 
